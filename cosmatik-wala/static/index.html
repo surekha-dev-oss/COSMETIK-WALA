@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cosmetik Wala - Makeup & Beauty Shop</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="topbar">✨ Free delivery on orders above ₹499 &nbsp;•&nbsp; Cash on Delivery available ✨</div>
+
+<header class="header">
+  <div class="wrap header-in">
+    <a href="#/" class="logo">💄 Cosmetik <span>Wala</span></a>
+    <form class="search" id="searchForm">
+      <input id="searchInput" type="search" placeholder="Search lipstick, kajal, foundation…" autocomplete="off">
+      <button aria-label="Search">🔍</button>
+    </form>
+    <nav class="nav">
+      <a href="#/shop">Shop</a>
+      <a href="#/wishlist" class="icon-link" title="Wishlist">♡<b id="wishCount" class="badge" hidden>0</b></a>
+      <a href="#/cart" class="icon-link" title="Cart">🛍️<b id="cartCount" class="badge" hidden>0</b></a>
+      <span id="authArea"></span>
+    </nav>
+  </div>
+</header>
+
+<main id="app" class="wrap"></main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="logo light">💄 Cosmetik <span>Wala</span></div>
+    <p>Your one-stop shop for sunscreen, foundation, lipstick, lip liner, kajal, mascara, eyeliner and all makeup.</p>
+    <small>© 2026 Cosmetik Wala. Made with ♥ in India.</small>
+  </div>
+</footer>
+
+<div id="modal" class="modal" hidden></div>
+<div id="toast" class="toast" hidden></div>
+<script src="/app.js"></script>
+</body>
+</html>
